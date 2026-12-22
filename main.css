@@ -1,9 +1,9 @@
 body {
-    background: #030b81;
+    background: #030b81 url("background.png") center / cover no-repeat fixed;
     color: rgb(255, 255, 255);
     text-align: center;
     font-family: cursive;
-    font-size: min(18px);
+    font-size: 18px;
     padding: 16px;
     min-height: 100vh;
 }
@@ -23,7 +23,7 @@ body {
     height: auto;
 }
 #tree.placing {
-    outline: 3px dashed gold;
+    outline: 3px dashed rgb(26, 146, 96);
 }
 .outline {
     background: transparent;
@@ -41,4 +41,26 @@ body {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: .5px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
 }
